@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="cable" width="60" height="80" patternUnits="userSpaceOnUse">
+      <rect width="60" height="80" fill="#d9c8b0"/>
+      <path d="M15 0 C45 20 45 20 15 40 C-15 60 45 60 15 80" stroke="#c4b096" stroke-width="10" fill="none"/>
+      <path d="M45 0 C15 20 15 20 45 40 C75 60 15 60 45 80" stroke="#cdb99f" stroke-width="10" fill="none"/>
+      <line x1="0" y1="0" x2="0" y2="80" stroke="#bba78c" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#cable)"/>
+  <text x="32" y="960" font-family="ui-monospace,Menlo,monospace" font-size="18" letter-spacing="3" fill="#5a4a38">PHOTO · LOOK 01</text>
+</svg>
